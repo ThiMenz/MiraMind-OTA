@@ -1,0 +1,6 @@
+{
+  "version": "1.2.0",
+  "url": "https://github.com/<owner>/<repo>/releases/latest/download/firmware.bin",
+  "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "notes": "Optional release notes"
+}
