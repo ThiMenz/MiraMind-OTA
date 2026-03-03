@@ -1,6 +1,5 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/<owner>/<repo>/releases/latest/download/firmware.bin",
-  "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
-  "notes": "Optional release notes"
+  "version": "0.0.0",
+  "url": "https://github.com/ThiMenz/MiraMind-OTA/releases/latest/download/firmware.bin",
+  "sha256": "ac5651ccabd632eb39565a1fa50ab467543a8bb8481fc33af163243d410728b0"
 }
